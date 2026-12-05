@@ -52,6 +52,33 @@
 - **Background Processing:** دعم الأذان والإشعارات في الخلفية.
 - **Build Automation:** GitHub Actions.
 
+
+
+
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/83cfbc25-a4d6-4a39-9d52-a2ce64fb97e1" />
+
+<img width="720" height="1280" alt="Screenshot_1796467113" src="https://github.com/user-attachments/assets/3cd2fa6a-e03c-4237-9660-59716ba3dd28" />
+
+<img width="720" height="1280" alt="Screenshot_1796467109" src="https://github.com/user-attachments/assets/c8e7ec66-e661-47ce-a652-5a7a0b6050dc" />
+
+<img width="720" height="1280" alt="Screenshot_1796468442" src="https://github.com/user-attachments/assets/d61fdb5c-e324-4af5-877d-7e852a39e2ef" />
+
+<img width="720" height="1280" alt="Screenshot_1796467120" src="https://github.com/user-attachments/assets/fd5844cb-b935-44cb-9855-d20054f959cc" />
+
+<img width="720" height="1280" alt="Screenshot_1796468477" src="https://github.com/user-attachments/assets/a869dc3c-f4eb-40ed-bec3-42b4ad22ef53" />
+
+<img width="720" height="1280" alt="Screenshot_1796467116" src="https://github.com/user-attachments/assets/a1a8d1c4-69e0-44f4-8f79-1017240b161b" />
+
+<img width="512" height="512" alt="ic_launcher-playstore" src="https://github.com/user-attachments/assets/8cfa08ff-2f77-45df-b552-5a44dcb13d08" />
+
+
+
+
+
+
+
+
+
 ## 🤍 الهدف
 
 توفير تطبيق بسيط وعملي يجمع أهم الأدوات التي يحتاجها المسلم لمتابعة مواقيت الصلاة والمحافظة عليها.
